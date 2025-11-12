@@ -1,0 +1,8 @@
+[
+	"/usr/local/bin/gauge",
+	"run",
+	"--machine-readable",
+	"--hide-suggestion",
+	"--simple-console",
+	"/Users/n100574/Desktop/Testinium/WEB/testinium_web/testiniumwebproject/specs/ExampleScenario.spec"
+]
